@@ -224,7 +224,7 @@ export default function Portfolio() {
             <div className="space-y-6">
               <GlassmorphicCard>
                 <p className="text-lg text-zinc-300">
-                  I’m a software developer with hands-on experience building
+                  I’m a software developer with 1+ years of experience building
                   scalable, production-ready applications and contributing
                   across the full development lifecycle.
                 </p>
@@ -388,7 +388,10 @@ export default function Portfolio() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-16">
             <SkillBadge name="Java" level={90} />
             <SkillBadge name="Spring Boot" level={88} />
+            <SkillBadge name="Quarkus" level={85} />
             <SkillBadge name="React.js" level={88} />
+            <SkillBadge name="GraphQL" level={85} />
+            <SkillBadge name="REST APIs" level={88} />
             <SkillBadge name="TypeScript" level={90} />
             <SkillBadge name="JavaScript" level={85} />
             <SkillBadge name="HTML/CSS" level={85} />
@@ -399,8 +402,11 @@ export default function Portfolio() {
             <SkillBadge name="Azure DevOps" level={85} />
             <SkillBadge name="AWS" level={75} />
             <SkillBadge name="CI/CD" level={82} />
+            <SkillBadge name="Docker" level={82} />
             <SkillBadge name="Selenium" level={80} />
             <SkillBadge name="Postman" level={82} />
+            <SkillBadge name="JUnit" level={82} />
+            <SkillBadge name="SonarQube" level={80} />
             <SkillBadge name="OOP" level={90} />
             <SkillBadge name="Data Structures & Algorithms" level={91} />
             <SkillBadge name="Agile SDLC" level={87} />
