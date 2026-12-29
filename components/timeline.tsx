@@ -5,6 +5,17 @@ import { useMobile } from "@/hooks/use-mobile";
 
 const experiences = [
   {
+    title: "Analyst, App Development",
+    company: "Standard Chartered GBS",
+    period: "Sep 2026 – Present | Chennai, India",
+    description: [
+      "Contributed to the development of the SSTM 2.0 Intelligent Document Processing (IDP) platform, enabling AI-driven document ingestion, document classification, OCR data extraction, schema-driven validation, and exception-handling workflows for Operations teams.",
+      "Developed Service Bench plugin and Experience API features using React, Quarkus, GraphQL, and REST APIs, delivering document upload, review, approval, and processing capabilities within the Service Bench platform.",
+      "Implemented Maker-Checker workflows, role-based access controls (RBAC), SC-IDP entitlement-driven authorization, and status-based actions to support governance, compliance, and secure operations.",
+      "Developed OCR schema management and extracted-data review interfaces, leveraging SC WebKit components and reusable platform services to improve operational efficiency and user experience.",
+    ],
+  },
+  {
     title: "Technology Apprentice",
     company: "Standard Chartered GBS",
     period: "Jul 2025 – Jul 2026 | Chennai, India",
